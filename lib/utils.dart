@@ -5,3 +5,4 @@ library utils;
 
 export './utils/extensions.dart';
 export './utils/functions.dart';
+export './utils/alarm_id_generator.dart';
